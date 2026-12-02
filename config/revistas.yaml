@@ -57,3 +57,43 @@ journals:
   - name: Politics & Gender
     issn: "1743-923X"
     calls_url: ""
+  # --- Añadidas dic 2026: pareja y life course ---
+  - name: Advances in Life Course Research
+    issn: "1569-4909"
+    calls_url: ""
+  - name: Journal of Family Research
+    issn: "2699-2337"
+    calls_url: ""
+  # --- Amistades y redes ---
+  - name: Social Networks
+    issn: "0378-8733"
+    calls_url: ""
+  - name: Journal of Social and Personal Relationships
+    issn: "0265-4075"
+    calls_url: ""
+  - name: Personal Relationships
+    issn: "1350-4126"
+    calls_url: ""
+  # --- Política ---
+  - name: Political Behavior
+    issn: "0190-9320"
+    calls_url: ""
+  - name: Electoral Studies
+    issn: "0261-3794"
+    calls_url: ""
+  - name: European Journal of Political Research
+    issn: "0304-4130"
+    calls_url: ""
+  # --- Población ---
+  - name: Genus
+    issn: "0016-6987"
+    calls_url: ""
+  - name: Population Research and Policy Review
+    issn: "0167-5923"
+    calls_url: ""
+  - name: Comparative Population Studies
+    issn: "1869-8980"
+    calls_url: ""
+  - name: Vienna Yearbook of Population Research
+    issn: "1728-4414"
+    calls_url: ""

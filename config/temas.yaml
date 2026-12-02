@@ -76,3 +76,38 @@ groups:
       - "bargaining within couples"
       - "time use of couples"
     must_also: []
+
+  - id: ideological_homogamy
+    label: "Homogamia / heterogamia ideológica en la pareja"
+    search_any:
+      - "political homogamy"
+      - "ideological homogamy"
+      - "political assortative mating"
+      - "assortative mating"
+      - "value similarity"
+      - "partner similarity"
+    # assortative mating solo trae educación e ingresos si no se filtra
+    must_also:
+      - "gender"
+      - "ideology"
+      - "ideological"
+      - "political"
+      - "values"
+      - "attitudes"
+
+  - id: friendship_networks
+    label: "Amistades y redes personales × pareja"
+    search_any:
+      - "friendship networks"
+      - "personal networks"
+      - "network size"
+      - "dyadic withdrawal"
+      - "friendship ties"
+      - "social networks"
+    must_also:
+      - "partner"
+      - "partnership"
+      - "union"
+      - "marriage"
+      - "couple"
+      - "cohabitation"
